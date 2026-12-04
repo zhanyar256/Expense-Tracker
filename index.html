@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="finance-container">
+        <h2>Finance Tracker</h2>
+        <div class="balance-card">
+            <h3>Total Balance</h3>
+            <p id="balance">$0.00</p>
+        </div>
+        <form id="transactionForm">
+            <input type="text" id="description" placeholder="Description" required>
+            <input type="number" id="amount" placeholder="Amount (positive/negative)" step="any" required>
+            <button type="submit">Add Transaction</button>
+        </form>
+        <ul id="transactionList"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
