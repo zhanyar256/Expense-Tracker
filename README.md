@@ -1,2 +1,8 @@
-# Expense-Tracker
-Finance Tracker Pro is an intuitive personal budget and expense management app crafted with HTML, CSS, and JavaScript. Track income and spending with instant balance calculation, color-coded transaction history, and automatic browser LocalStorage persistence.
+# Finance Tracker Pro
+
+A clean and intuitive web application to monitor daily income and expenses with local storage persistence.
+
+## Features
+- Dynamic balance calculation.
+- Color-coded transaction history.
+- LocalStorage data saving.
